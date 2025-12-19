@@ -150,7 +150,7 @@ document.addEventListener('keydown', (event)=> {
 
     // Scroll the container only after 20 characters
     if (totalTyped.length >= 20) {
-        const scrollAmount = (totalTyped.length - 20) * 14;
+        const scrollAmount = (totalTyped.length - 20) * 16;
         textContainer.scrollLeft = scrollAmount;
     }
 })
@@ -168,6 +168,8 @@ function resetTest(){
     errors = 0;
     textContainer.scrollLeft = 0;
     longText = generateLongText();
+    textContainer.textContent = longText;
+    textContainer.style.display = 'block';
     init();
 }
 
